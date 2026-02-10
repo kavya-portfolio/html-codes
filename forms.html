@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formas in html</title>
+</head>
+<body>
+    <form  action="" method="get" autocomplete="off">
+        <label for="fulname">fullname:</label>
+        <input type="text" id="fulname" placeholder="enter fullname" autofocus="">
+        <br>
+        <label for="mail">email:</label>
+        <input type="text" id="mail" placeholder="enter your email">
+        <br>
+        <label for="pass">password:</label>
+        <input type="text" id="pass" placeholder="enter your password">
+        <br>
+        <label for="mobile">phone number:</label>
+        <input type="text" id="mobile" placeholder="enter your phonenumber">
+        <br>
+        <input type="submit">
+        <!--radio button-->
+        <form action="">
+            <lable for="">first name:</lable>
+            <input type="text" placeholder="first name" name="fname">
+            <br>
+            <lable for="">last name:</lable>
+            <input type="text" placeholder="last name" name="lname">
+            <br>
+            <lable for="">email:</lable>
+            <input type="email" placeholder="enter your email id" name="mail">
+            <br>
+            <lable for="">password:</lable>
+            <input type="text" placeholder="enter your password" name="pass">
+            <br>
+            <lable for="">phone no:</lable>
+            <input type="tel" placeholder="enter your phno" name="phno">
+            <br>
+            <lable for="">address:</lable>
+            <textarea cols="30" rows="4" name="address"></textarea>
+            <br>
+            <label for="">age:</label>
+            <input type="number" placeholder="enter ur age" name="age">
+            <br>
+            <label for="">gender:</label>
+            <input type="radio" name="gen" value="female"><label>female</label>
+            <input type="radio" name="gen" value="male"><label>male</label>
+            <input type="radio" name="gen" value="other"><label>other</label>
+            <br>
+            <label for="">DOB</label>
+            <!--any one in date and time both can work in different way-->
+            <input type="date">
+            <input type="datetime-local" name="date">
+            <br>
+            <label for="">nationality:</label>
+           
+            <select name="nation" id="">
+                <option value="india">india</option>
+                <option value="korea">korea</option>
+                <option value="USA" selected>USA</option>
+                <option value="thailand">thailand</option>
+                <option value="italy">italy</option>
+            </select>
+            <!--check box-->
+            <label for="">hobbies:</label>
+            <input type="checkbox" name="hobby" value="drawing"><label>drawing</label>
+            <input type="checkbox" name="crochet" value="crochet"><label>crochet</label>
+            <input type="checkbox" name="dan" value="dancing"><label>dancing</label>
+            <input type="checkbox" name="swim" value="swimming"><label>swimming</label>
+            <input type="checkbox" name="read" value="raeding"><label>reading</label>
+            <br>
+            <label for="">upload cv:</label>
+            <input type="file" name="file">
+            <br>
+            <!--datalist-->
+            <datalist id="date">
+                <option value="india">india</option>
+                <option value="korea">korea</option>
+                <option value="USA" selected>USA</option>
+                <option value="thailand">thailand</option>
+                <option value="italy">italy</option>
+            </datalist>
+            <!--range-->
+            <input type="range" name="range" id="range"><span id="show"></span>
+            <br>
+            <!--color can aslo added if we need-->
+            <input type="color" name="color"><br>
+            <!--both can do-->
+            <input type="submit">
+            <input type="reset">
+
+            <button type="reset">reset</button>
+            <button type="submit">submit</button>
+        </form>
+    </form>
+    <!--some attributes-->
+    
+</body>
+</html>

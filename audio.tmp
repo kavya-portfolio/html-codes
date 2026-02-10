@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <audio src="./audio.mp3" controls loop autoplay>/audio</audio>
+    <audio controls>
+        <source src="./audio.mp3">
+        <source src="./audio.mp4">
+        <source src="./audio.aac">
+        <source src="./audio.webm">
+        <source src="./audio.wav">
+    </audio>
+
+    <video src="./video1.mp4" controls loop autoplay width="300" >/video</video>
+    <video controls>
+        <source src="./video.mp3">
+        <source src="./video.mp4">
+        <source src="./video.aac">
+        <source src="./video.webm">
+    </video>
+</body>
+</html>
